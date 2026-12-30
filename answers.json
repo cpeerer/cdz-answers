@@ -1,5 +1,225 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T12:35:46",
-  "tasks": {}
+  "updated_at": "2026-12-30T16:49:43",
+  "tasks": {
+    "e8fd76f719db3f03b28b06b88de755a6": {
+      "correct": [
+        {
+          "type": "answer/multiple",
+          "answer": {
+            "ids": [
+              "d1f85b66-82a5-4a76-b139-4fe98c20f1b1",
+              "960fd740-4a73-40b0-a492-8aba0d456e54"
+            ]
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    },
+    "600201c2208a08f8e82861f4fad1c58a": {
+      "correct": [
+        {
+          "type": "answer/match",
+          "answer": {
+            "match": {
+              "472e853f-00a9-4c86-b8f3-d9a4d4a5849b": [
+                "2eb7901a-e686-427f-8de0-b044e91561e2"
+              ],
+              "3dc812a6-5e96-435a-b1ae-db4d6dc66c4f": [
+                "b2c5c4a4-1704-43a4-8946-9c25c9bf2534"
+              ],
+              "f8966311-cb06-42c9-a3a3-a1d72d8d0753": [
+                "0228175b-27c6-4ad9-b842-bb6e225b8f95"
+              ]
+            }
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    },
+    "fda1f4340983496238e5c016229d237e": {
+      "correct": [],
+      "wrong": [
+        {
+          "type": "answer/multiple",
+          "answer": {
+            "ids": [
+              "a7206ec9-fa79-45b3-8f83-10fedfcbde0c",
+              "8daa2f9f-47c3-4ef4-a7fb-89b682d15ccb",
+              "6a254acf-6b55-4573-945f-ef4fb7cf5d03"
+            ]
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ]
+    },
+    "0a62906dd4ddf84cc1e89983b1358c76": {
+      "correct": [
+        {
+          "type": "answer/match",
+          "answer": {
+            "match": {
+              "71efefe1-b903-4629-8b8c-e644a770829a": [
+                "9631faea-3d60-4f39-9818-c4fe2f275276"
+              ],
+              "c67e7ea7-6690-4893-aa37-f6564703173f": [
+                "946f760a-915b-4868-8944-ef0ced9df1d0"
+              ],
+              "62ede352-a5ce-459f-9a16-8a9f7931e918": [
+                "2eff5838-7ed6-48a6-ad47-28123ff7f353"
+              ],
+              "2f953922-aaa4-4b5b-b5cb-d4d082fbd028": [
+                "dd1345b3-1903-434f-9b62-4c0b58afc2a0"
+              ]
+            }
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    },
+    "d968d841ed0482acdd2da3d144d26408": {
+      "correct": [
+        {
+          "type": "answer/inline/choice/single",
+          "answer": {
+            "text_position_answer": [
+              {
+                "text_id": "d149cde2-5d42-4d23-a078-2b7ff6612d96",
+                "position_id": "f0f40ed9-1972-49ac-9c09-2bf669ede4d0",
+                "id": "17b16970-7cc9-4464-822a-19183a75f1ce"
+              },
+              {
+                "text_id": "d149cde2-5d42-4d23-a078-2b7ff6612d96",
+                "position_id": "8f3119aa-f755-4bf7-b271-0ca868475ba4",
+                "id": "18384dc7-2c98-414b-a138-4ae7ffba83ef"
+              },
+              {
+                "text_id": "d149cde2-5d42-4d23-a078-2b7ff6612d96",
+                "position_id": "4dd7239f-d84c-47e9-83a7-776e6353c62e",
+                "id": "c94b1a5d-19fd-4cd3-8fc2-491674ef8bcf"
+              }
+            ]
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    },
+    "8371be9aa626f310d4c657990635ae5c": {
+      "correct": [
+        {
+          "type": "answer/inline/choice/single",
+          "answer": {
+            "text_position_answer": [
+              {
+                "text_id": "2ff12942-12b8-475e-930a-a2b4e438318a",
+                "position_id": "66f8c1e0-5afe-4626-9f2c-f1af3ea18bdf",
+                "id": "d7c3dab6-88d0-4b2a-8796-fb48d5d9598c"
+              },
+              {
+                "text_id": "2ff12942-12b8-475e-930a-a2b4e438318a",
+                "position_id": "b0f13174-06f1-4a57-9395-37f64ed5f268",
+                "id": "154ea7fc-6a20-423f-9f18-523e9010e3b6"
+              },
+              {
+                "text_id": "2ff12942-12b8-475e-930a-a2b4e438318a",
+                "position_id": "d1807e54-0a34-499a-a8bf-2e97646781ac",
+                "id": "431a9f2f-1197-41fa-9262-139176ce3093"
+              },
+              {
+                "text_id": "2ff12942-12b8-475e-930a-a2b4e438318a",
+                "position_id": "904d70b6-dbb7-4254-8d02-bd20df7a83a3",
+                "id": "268da54c-dc95-4e4c-893a-6dacb6624e5d"
+              }
+            ]
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    },
+    "2e74f44189b2bcefaa44933c8c4b41d7": {
+      "correct": [
+        {
+          "type": "answer/order",
+          "answer": {
+            "ids_order": [
+              "c24931d2-7cef-4b35-9d5d-191f6b3f1505",
+              "07b20c13-e409-41c7-b1e6-07cbac4509c2",
+              "69669d6f-1a49-4bdc-920e-16351c6ed10e",
+              "a474b301-70a7-4d08-9e19-e8cb1e13d5dd"
+            ]
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    },
+    "54e819072c425c6c6ec3455c6f1af40c": {
+      "correct": [],
+      "wrong": [
+        {
+          "type": "answer/multiple",
+          "answer": {
+            "ids": [
+              "eef70200-bec4-491b-8d3a-5d10afd21d7d",
+              "e044ff7d-4f55-47ab-87b6-a57c3881c1f0",
+              "5b164ad5-0cee-4679-ad61-ccee9339030d"
+            ]
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ]
+    },
+    "c25b0f9c91c476d35b3f918bc7fbab63": {
+      "correct": [
+        {
+          "type": "answer/match",
+          "answer": {
+            "match": {
+              "42524e46-60bb-4510-adbc-c6399b513817": [
+                "020bf2ff-3401-4167-971f-3ae7b27f1036"
+              ],
+              "0c04e1dc-7719-4539-8fde-7dced9d1edfc": [
+                "6f643608-8104-42fc-926b-5bb04a4953c8"
+              ],
+              "86e6b0dc-0de1-419f-b23e-8d36e3bc9123": [
+                "dd4c41c2-447b-4aea-b2a0-8c486b96c7ff"
+              ]
+            }
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    },
+    "7a53494d7724326e25186e83f56db114": {
+      "correct": [
+        {
+          "type": "answer/match",
+          "answer": {
+            "match": {
+              "9edf89ac-50e0-4f01-b38c-16d85815feb7": [
+                "1c2e2528-1b2e-4629-bbfe-34bf59d4ba6f"
+              ],
+              "34f4f89c-7d07-4a62-af1c-b737863cf64d": [
+                "d583212b-d598-460a-a520-39b726c09fbb"
+              ],
+              "786e6a1c-62f6-4768-9475-b71c8135608e": [
+                "323b37ec-55d4-4991-b15b-e195dc6c5621"
+              ],
+              "516c2197-8545-4cec-951e-b79aa4873862": [
+                "68e9a00e-a25e-488a-9e36-74f794c44624"
+              ]
+            }
+          },
+          "at": "2026-12-30T16:49:43"
+        }
+      ],
+      "wrong": []
+    }
+  }
 }
